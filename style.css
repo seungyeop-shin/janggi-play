@@ -7,7 +7,7 @@
 *{box-sizing:border-box}
 [hidden]{display:none!important}
 html,body{margin:0;min-height:100%}
-body{font:16px/1.55 var(--body);color:var(--paper);background:var(--night);word-break:keep-all;-webkit-tap-highlight-color:transparent}
+body{font:1rem/1.55 var(--body);color:var(--paper);background:var(--night);word-break:keep-all;-webkit-tap-highlight-color:transparent}
 .backdrop{position:fixed;inset:0;width:100%;height:100%;z-index:-1;transition:filter .5s}
 body[data-screen=game] .backdrop{filter:brightness(.42) saturate(.75)}
 .screen{display:none}
@@ -126,4 +126,15 @@ dialog .body .msg{margin:14px 0 0}
 @keyframes tease{from{transform:rotate(-9deg)}to{transform:rotate(9deg)}}
 @keyframes tongue{from{transform:scaleY(.55)}to{transform:scaleY(1.15)}}
 dl{display:grid;grid-template-columns:auto 1fr;gap:6px 14px;margin:0}dt{font-weight:600;color:var(--gold);white-space:nowrap}dd{margin:0}
+/* 휴대폰: 글씨와 기물을 키운다 */
+@media(max-width:560px){
+  html{font-size:18.5px}
+  .btn{font-size:1.08rem}
+  .seg small,.msg{font-size:.95rem}
+  .tools .btn{font-size:1rem;min-height:50px}
+  #status{font-size:1.1rem}
+  #game{--w:min(100vw - 16px,(100dvh - 312px)*var(--ar))}
+  .pc svg{width:min(104%,calc(var(--s) + 14%))}
+  .pc text{font-size:63px}
+}
 @media(prefers-reduced-motion:reduce){.loser svg,.loser .tongue{animation:none}*{transition-duration:.01ms!important}#shout.on{animation-timing-function:step-end}}
