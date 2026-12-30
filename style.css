@@ -16,6 +16,7 @@ body[data-screen=game] #game{display:grid}
 h1,h2{font-family:var(--title);font-weight:400;line-height:1.1;margin:0;text-wrap:balance}
 
 .btn{font:600 1rem/1.2 var(--body);color:var(--paper);background:#24476a;border:1px solid var(--line);border-radius:6px;padding:.8em 1.1em;min-height:46px;cursor:pointer;transition:background .15s}
+a.btn{text-align:center;text-decoration:none}
 .btn:hover{background:#2f5a84}
 .btn.primary{background:var(--red);border-color:#f0a58e66}.btn.primary:hover{background:var(--red-hi)}
 .btn.quiet{background:transparent}.btn.quiet:hover{background:#ffffff14}
